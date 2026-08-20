@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        
+        
+            #login
+            {
+               width: 300px; 
+               background-color: #d4a373;
+               border-radius: 10px;
+               padding: 10px;
+            }
+            .email
+            {
+                    border-radius: 10px;
+                    margin-bottom: 15px;
+                    padding: 10px;
+                    border: none;
+            }
+            .password
+            {
+                    border-radius: 10px;
+                    margin-bottom: 1px;
+                    padding: 10px;
+                    border: none;
+            }
+            body
+            {
+                background-image: url('background-image.jfif');
+                opacity: 0.8;
+                background-size: cover;
+                height:100%;    
+                width:100%;
+            }
+            #fpass
+            {
+                padding-left: 90px;
+            }
+            .login
+            {
+                display:flex;
+                border: 3px solid black;
+                width: 400px;
+                padding-top:30px;
+                padding-bottom:20px;
+                justify-content: center;
+                margin-left:50%;
+            }
+    </style>
+</head>
+<body>
+    <div class="login">
+
+                    <table id="one">
+                        <tr>
+                                <th style="font-family: 'Times New Roman', Times, serif; font-size: 20px;">Log In</th>
+                        </tr>
+                        <tr>
+                                <td><p>Welcome back ! Please enter your detail</p></td>
+                        </tr>
+                    <tr id="email">
+                        <td>Email </td>
+                    </tr>
+                        <tr >
+                            <td><input class="email" type="text" placeholder="Enter your email adress" size="40px"></td>
+                        </tr>
+                <tr id="password">
+                    <td>Password</td>
+                </tr>
+                    <tr >
+                            <td> <input class="password"type="password" placeholder="Enter your password" size="40px" maxlength="8"></td>
+                    </tr>
+                    <tr>
+                                <td><p id="fpass">Forgat Password ?</p></td>
+                    </tr>
+
+                <tr>
+                    <td>
+                            <input  id="login" type="submit" value="Log In" size="100px">
+                    </td>
+                </tr>
+                </table>
+</div>
+</body>
+</html>
